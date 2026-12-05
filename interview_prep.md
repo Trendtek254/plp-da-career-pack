@@ -45,3 +45,25 @@ I would approach the problem systematically:
 3. Break down sales by product, location, customer segment, and acquisition channel.
 4. Investigate possible causes, such as reduced traffic, product availability, pricing changes, or technical issues.
 5. Present the findings and recommend actions supported by the data.
+
+6. ## Part 2: Behavioural Interview Questions (STAR Method)
+
+### 1. Tell me about a time you solved a challenging problem.
+
+**Situation:** During my PLP Academy PesaPap Mobile Money Growth Analytics capstone, I worked with transaction data containing records that needed validation.
+
+**Task:** My responsibility was to prepare reliable data for analysis and reporting.
+
+**Action:** I used Python and Pandas to inspect the data, identify transactions occurring before customer signup dates, and remove those invalid records. I also checked for missing values and duplicate transaction IDs.
+
+**Result:** I produced a cleaned dataset containing 8,263 valid transactions from the original 12,000 records. This provided a more reliable foundation for my analysis and dashboard.
+
+### 2. Tell me about a time you learned something new to complete a task.
+
+**Situation:** During my PLP Academy capstone, I needed to present my data analysis findings in a way that stakeholders could understand.
+
+**Task:** I needed to develop a dashboard that communicated important business metrics and trends.
+
+**Action:** I worked with Google Sheets and Looker Studio to connect my cleaned data, create KPI scorecards, build charts, and add filters for exploring the results.
+
+**Result:** I created an interactive dashboard showing transaction volume, transaction value, product performance, county performance, acquisition channels, and A/B testing results. This strengthened my ability to communicate analytical findings visually.
